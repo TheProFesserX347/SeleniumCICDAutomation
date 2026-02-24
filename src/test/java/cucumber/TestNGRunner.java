@@ -7,5 +7,7 @@ import io.cucumber.testng.CucumberOptions;
 		"pretty", "html:target/cucumber-reports/cucumber.html",
 		"json:target/cucumber-reports/cucumber.json" }, tags = "@Negative_Run")
 public class TestNGRunner extends AbstractTestNGCucumberTests {
+	
+	//Cucumber Run via CICD Automation
 
 }
