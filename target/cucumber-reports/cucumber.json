@@ -1,0 +1,80 @@
+[
+  {
+    "line": 2,
+    "uri": "file:src/test/java/cucumber/NegativeLogin.feature",
+    "id": "place-order-in-an-ecommerce-website-using-data-provided-with-incorrect-login",
+    "keyword": "Feature",
+    "name": "Place order in an ECommerce Website using data provided with incorrect login",
+    "description": "",
+    "elements": [
+      {
+        "line": 4,
+        "type": "background",
+        "keyword": "Background",
+        "name": "",
+        "description": "",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "cucumberStepDefinition.StepDefImplement.User_lands_on_the_LoginPage_of_ECommerce_Website()"
+            },
+            "name": "User lands on the LoginPage of ECommerce Website",
+            "result": {
+              "duration": 4352282500,
+              "status": "passed"
+            }
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2026-02-20T03:17:42.507Z",
+        "line": 13,
+        "id": "place-order-in-an-ecommerce-website-using-data-provided-with-incorrect-login;negative-test-of-placing-the-order;;2",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "name": "Negative Test of placing the order",
+        "description": "",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "line": 9,
+            "match": {
+              "location": "cucumberStepDefinition.StepDefImplement.User_get_Error_Code(java.lang.String)",
+              "arguments": [
+                {
+                  "val": "lamdulyandubhai@kokamada.com",
+                  "offset": 37
+                }
+              ]
+            },
+            "name": "User logs in with incorrect Username lamdulyandubhai@kokamada.com and get Error Code",
+            "result": {
+              "duration": 3176627300,
+              "status": "passed"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@tag"
+          },
+          {
+            "name": "@Negative_Run"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "name": "@tag",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  }
+]
